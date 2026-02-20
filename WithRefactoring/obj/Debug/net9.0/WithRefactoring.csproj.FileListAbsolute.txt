@@ -1,0 +1,14 @@
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\bin\Debug\net9.0\WithRefactoring.exe
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\bin\Debug\net9.0\WithRefactoring.deps.json
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\bin\Debug\net9.0\WithRefactoring.runtimeconfig.json
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\bin\Debug\net9.0\WithRefactoring.dll
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\bin\Debug\net9.0\WithRefactoring.pdb
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.AssemblyInfoInputs.cache
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.AssemblyInfo.cs
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.csproj.CoreCompileInputs.cache
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.dll
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\refint\WithRefactoring.dll
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.pdb
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\WithRefactoring.genruntimeconfig.cache
+C:\Users\dexify\Desktop\WithRefactoring\WithRefactoring\obj\Debug\net9.0\ref\WithRefactoring.dll
